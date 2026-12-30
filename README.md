@@ -21,4 +21,4 @@
 ## 实验
 
 - [DND](https://github.com/adolfsu/DND) — AI 当 DM 的网页跑团（完善中）
-- [model-rankings-pages](https://github.com/adolfsu/model-rankings-pages) — AI 模型榜单静态站（已归档，[Pages 仍可访问](https://adolfsu.github.io/model-rankings-pages/)）
+- [model-rankings-pages](https://github.com/adolfsu/model-rankings-pages) — AI 模型榜单静态站，每天自动刷新（[在线查看](https://adolfsu.github.io/model-rankings-pages/)）
